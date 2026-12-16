@@ -128,6 +128,10 @@ class SvtAiManager with _AiManagerBase {
   SvtAiManager(this.enemyAi);
   NiceAiCollection? aiCollection;
 
+  SvtAiManager copy() => SvtAiManager(enemyAi)
+    ..aiCollection = aiCollection
+    ..usedAiReactionTurnStart = usedAiReactionTurnStart.toSet();
+
   Future<void> fetchAiData(BattleData battleData) async {
     // Orochi recollection quests use AI 404350, which always activates the opening skill
     // The other seven Fantasy Trees already use AI that checks how many trees have been defeated

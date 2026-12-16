@@ -2815,7 +2815,7 @@ class BattleServantData {
       ..niceEnemy = niceEnemy
       ..baseEnemy = baseEnemy
       ..niceSvt = niceSvt
-      ..svtAi = svtAi
+      ..svtAi = svtAi.copy()
       ..playerSvtData = playerSvtData?.copy()
       ..fieldIndex = fieldIndex
       ..deckIndex = deckIndex

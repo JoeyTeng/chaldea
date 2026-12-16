@@ -1847,6 +1847,7 @@ class BattleData {
       ..totalTurnCount = totalTurnCount
       ..criticalStars = criticalStars
       .._uniqueIndex = _uniqueIndex
+      .._addOrder = _addOrder
       ..cardDealt = cardDealt
       ..currentCards = currentCards.toSet()
       ..remainingCards = remainingCards.toSet()
@@ -1887,6 +1888,7 @@ class BattleData {
       ..totalTurnCount = copy.totalTurnCount
       ..criticalStars = copy.criticalStars
       .._uniqueIndex = copy._uniqueIndex
+      .._addOrder = copy._addOrder
       ..cardDealt = copy.cardDealt
       ..currentCards = copy.currentCards
       ..remainingCards = copy.remainingCards
