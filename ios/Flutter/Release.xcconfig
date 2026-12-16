@@ -1,3 +1,0 @@
-#include? "Pods/Target Support Files/Pods-Chaldea/Pods-Chaldea.release.xcconfig"
-#include? "Pods/Target Support Files/Pods-Chaldea/Pods-Chaldea.profile.xcconfig"
-#include "Generated.xcconfig"
